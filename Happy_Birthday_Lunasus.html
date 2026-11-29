@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday, Lunasus! 🎂</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#7b3654;text-align:center;font-family:Georgia,serif;background:linear-gradient(135deg,#ffe5f0,#fff8fb,#f9d9e9);overflow-x:hidden}
+main{max-width:760px;margin:auto;padding:22px 16px 55px}.hero{padding:65px 10px 45px}
+h1{font-size:clamp(2.4rem,9vw,4rem);font-style:italic;color:#c54e83;margin:12px 0}
+p{font-size:1.07rem;line-height:1.8}.sub{font:12px Arial;letter-spacing:2px;text-transform:uppercase;color:#b65c87}
+.card{background:#ffffffc9;border:1px solid #f3c9dc;border-radius:24px;padding:27px 20px;margin:22px 0;box-shadow:0 12px 35px #bd5b8114;animation:fade .8s ease both}
+.emoji{font-size:45px}button{background:#c54e83;color:white;border:0;padding:13px 22px;border-radius:30px;font-size:16px;cursor:pointer;box-shadow:0 6px 16px #c54e8330}
+button:hover{transform:translateY(-2px)}.memory{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.tile{background:#ffe0ec;border-radius:14px;padding:28px 10px;font-size:2rem}
+a{color:#c54e83}.footer{font:12px Arial;color:#ab6d89;margin-top:40px}
+.floating{position:fixed;bottom:-40px;animation:float 8s linear infinite;opacity:.55;pointer-events:none}
+@keyframes float{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+</style></head>
+<body><main>
+<section class="hero"><div class="emoji">💗🌷💗</div><div class="sub">a little birthday surprise</div><h1>Happy Birthday!</h1><p>Love—ay, este, Lunasus! 😅💗 This little corner of the internet is just for your special day. 🌷</p><button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your birthday gift 💌</button></section>
+<section class="card" id="letter"><div class="emoji">💌</div><h2>A Birthday Message for You</h2><p>Hi, love—ay, este, Lunasus! 😅 Happy birthday! My wish for you is simple: I hope you stay happy and that things are always okay for you. I'm sorry that this is only a small gift for now. Hopefully, someday, I can give you something more than just this. But for now, I hope we get to keep knowing each other and learning more about one another.
+
+I hope your birthday is full of happiness, and please don't feel sad all the time. If ever something is bothering you, you can tell me. Maybe I can help, even in a small way.
+
+I won't make this message any longer. Thank you so, so much for everything. I'll head back to Affinity for now—unless you'd rather have roses, hehehee. Thank you, thank you! Love you so muchhhhh! Always, every day. Remember that I'm always here if you need someone to talk to. Happy birthday again! 🎂💗</p></section>
+<section class="card"><div class="emoji">🌷</div><h2>Birthday Flowers for You</h2><p>A virtual bouquet to go with your birthday—may life keep giving you reasons to bloom, grow, and smile.</p><div style="font-size:60px">💐🌸🌷</div></section>
+<section class="card"><div class="emoji">🎵</div><h2>Your Birthday Soundtrack</h2><p>Pick a song you love and make today a little more memorable.</p><p><a href="https://open.spotify.com" target="_blank" rel="noopener">Tap here to listen 🎧</a></p><small>You can replace this link with your song of choice.</small></section>
+<section class="card"><div class="emoji">📸</div><h2>Little Moments</h2><p>May the year ahead be full of moments worth remembering, new adventures, and happy surprises.</p><div class="memory"><div class="tile">🫶</div><div class="tile">🌅</div><div class="tile">🌻</div><div class="tile">💞</div></div></section>
+<section class="card"><div class="emoji">🎁</div><h2>One Last Birthday Wish</h2><p>May your wishes find their way to you, one by one. Happy birthday again! ✨</p><button onclick="document.getElementById('surprise').textContent='Wishing you a year filled with joy, growth, kind people, and beautiful surprises. Happy birthday, Lunasus! 🎂🌷';">Click for a little surprise</button><p id="surprise"></p></section>
+<div class="footer">a birthday surprise made with care 💗</div></main>
+<script>
+for(let i=0;i<12;i++){let h=document.createElement('div');h.className='floating';h.textContent=['💗','🌸','✨'][i%3];h.style.left=(Math.random()*100)+'vw';h.style.animationDelay=(Math.random()*8)+'s';h.style.animationDuration=(6+Math.random()*7)+'s';document.body.appendChild(h)}
+</script></body></html>
